@@ -46,8 +46,8 @@ github.com/go-playground/universal-translator v0.18.2 h1:LCsMLC9RzmbUMNUPVYD15dm
 github.com/go-playground/universal-translator v0.18.2/go.mod h1:67VZIMp5lQpDWlnStOct22q1bkdJGJqHghbOtmkawxk=
 github.com/go-playground/validator/v10 v10.30.6 h1:E+mymlPNRzAMNz1FShrRvLeGWcprF5w305eLLgWieuo=
 github.com/go-playground/validator/v10 v10.30.6/go.mod h1:jPLL8SKCXGe/g87QmEyNw3NO28nmGt5GCnZnufm7rj4=
-github.com/gofiber/contrib/v3/monitor v1.2.6 h1:n85qCEH2yXmAQmrDLu5LvgYnlvGsiOMky45GumLFiww=
-github.com/gofiber/contrib/v3/monitor v1.2.6/go.mod h1:YEjC++m1AONI0VfGDtkEmPFyX9aVNtMcJaNoQirLOVA=
+github.com/gofiber/contrib/v3/monitor v1.2.7 h1:2CltRW7k66z/pDBFlxm2EiBga6XQtMq9eZdzWpVKn/U=
+github.com/gofiber/contrib/v3/monitor v1.2.7/go.mod h1:q5mQxK3g6iUc8FSAgX0qDs2B7NLOF+zr0UekbIuyuN4=
 github.com/gofiber/contrib/v3/swaggo v1.0.18 h1:1LiLyq/5TQS9Sqf7afdFHUFojYkqnSmz4y1pkC7c0Fg=
 github.com/gofiber/contrib/v3/swaggo v1.0.18/go.mod h1:JvM5/5+5YR44o47EKio0Sdw4kIPm8+2tNTIMW2aqHXk=
 github.com/gofiber/fiber/v3 v3.7.0 h1:aF+GfB7nP9Dd0wVsv6wmr8675v66OGfjSyoDhPmvKEo=
