@@ -12,7 +12,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/main ./cmd/api
 
 # Runtime stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk upgrade --no-cache && apk add --no-cache ca-certificates wget && adduser -D -u 10001 app
 
